@@ -26,7 +26,7 @@ I enjoy **local-first apps**, interactive interfaces, design systems and termina
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| **[presupuesto](https://presupuesto-three-sigma.vercel.app/)** · [code](https://github.com/JeremyE7/presupuesto) | Local-first personal finance ledger: monthly budgets, category breakdowns, receipt OCR and visual reports. | `React 19` `Vite` `IndexedDB` `Recharts` `Tesseract` |
+| **[presupuesto](https://presupuesto-three-sigma.vercel.app/)** | Local-first personal finance ledger: monthly budgets, category breakdowns, receipt OCR and visual reports. | `React 19` `Vite` `IndexedDB` `Recharts` `Tesseract` |
 | **[Rec-Ord](https://rec-ord-gold.vercel.app/)** · [code](https://github.com/JeremyE7/Rec-Ord) | Local-first PWA for tracking progress over time: create records, add entries and see the direction at a glance. | `Astro` `TypeScript` `Tailwind` `PWA` |
 | **[ChoosePath](https://github.com/JeremyE7/ChoosePath_Frontend)** | AI narrative adventure where every decision branches a story generated with Gemini, with an interactive SVG decision tree and online scoreboard. | `Angular 21` `Gemini` `MongoDB` `GSAP` |
 | **[OdentCore](https://www.odentcore.com/)** | Multi-tenant dental clinic SaaS: patients, scheduling, billing, analytics, role-based permissions and audit logs. | `Angular` `TypeScript` `Supabase` `PostgreSQL` |
@@ -34,8 +34,8 @@ I enjoy **local-first apps**, interactive interfaces, design systems and termina
 
 ## More work
 
-- **[ambar](https://github.com/JeremyE7/ambar)** — modal terminal code editor written in Rust with LSP, tree-sitter, formatting, tabs, windows and a task panel.
 - **[TuiBase](https://github.com/JeremyE7/TuiBase)** — extensible Rust TUI for managing SAP/Sybase ASE databases through `isql` and T-SQL.
+- **[Symphon.ia](https://symphon-ia.vercel.app/)** — AI music hackathon project built with Astro, React and Google Gemini.
 - **[Pizzería Artusi](https://github.com/JeremyE7/pizzeria-artusi-booking-mvp)** — AI-ready restaurant booking assistant with availability rules, idempotent confirmations and a kitchen panel. Live demo: [pizzeria-artusi.onrender.com](https://pizzeria-artusi.onrender.com).
 
 ## Toolbox
