@@ -20,24 +20,32 @@
 
 I build production web products with **TypeScript, Angular, React and Node.js**, backed by **PostgreSQL**. I care about tests, clear contracts and the unglamorous details that make software reliable.
 
-I also work with **Python/FastAPI** and **LLM integrations** when a product needs them.
+I enjoy **local-first apps**, interactive interfaces, design systems and terminal tools in **Rust**. I also use **Python/FastAPI** when a backend calls for it.
 
 ## Selected work
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| **[presupuesto](https://presupuesto-three-sigma.vercel.app/)** · [code](https://github.com/JeremyE7/presupuesto) | Local-first personal finance ledger: monthly budgets, category breakdowns, receipt OCR and visual reports. | `React 19` `Vite` `IndexedDB` `Recharts` `Tesseract` |
+| **[Rec-Ord](https://rec-ord-gold.vercel.app/)** · [code](https://github.com/JeremyE7/Rec-Ord) | Local-first PWA for tracking progress over time: create records, add entries and see the direction at a glance. | `Astro` `TypeScript` `Tailwind` `PWA` |
+| **[ChoosePath](https://github.com/JeremyE7/ChoosePath_Frontend)** | AI narrative adventure where every decision branches a story generated with Gemini, with an interactive SVG decision tree and online scoreboard. | `Angular 21` `Gemini` `MongoDB` `GSAP` |
 | **[OdentCore](https://www.odentcore.com/)** | Multi-tenant dental clinic SaaS: patients, scheduling, billing, analytics, role-based permissions and audit logs. | `Angular` `TypeScript` `Supabase` `PostgreSQL` |
 | **[Jept](https://github.com/JeremyE7/jept)** | Local LLM client and multi-provider proxy with streaming, token/cost tracking and knowledge projects. | `TypeScript` `React` `Node.js` `SSE` |
-| **[Pizzería Artusi](https://github.com/JeremyE7/pizzeria-artusi-booking-mvp)** · [demo](https://pizzeria-artusi.onrender.com) | AI-ready restaurant booking assistant with availability rules, idempotent confirmations, a kitchen panel and 20 tests. | `Python` `FastAPI` `PostgreSQL` `LLM-ready` |
+
+## More work
+
+- **[ambar](https://github.com/JeremyE7/ambar)** — modal terminal code editor written in Rust with LSP, tree-sitter, formatting, tabs, windows and a task panel.
+- **[TuiBase](https://github.com/JeremyE7/TuiBase)** — extensible Rust TUI for managing SAP/Sybase ASE databases through `isql` and T-SQL.
+- **[Pizzería Artusi](https://github.com/JeremyE7/pizzeria-artusi-booking-mvp)** — AI-ready restaurant booking assistant with availability rules, idempotent confirmations and a kitchen panel. Live demo: [pizzeria-artusi.onrender.com](https://pizzeria-artusi.onrender.com).
 
 ## Toolbox
 
-`TypeScript` `Angular` `React` `Node.js` `PostgreSQL` `Python` `FastAPI` `Docker` `pytest` `GitHub Actions` `LLM APIs`
+`TypeScript` `Angular` `React` `Node.js` `PostgreSQL` `Rust` `Python` `FastAPI` `Docker` `pytest` `GitHub Actions` `LLM APIs`
 
 ## Currently
 
 - Building **OdentCore**, a multi-tenant clinic platform with Angular, TypeScript and PostgreSQL.
-- Building **Pizzería Artusi**, a production-style booking assistant with a deterministic booking engine and an AI-ready intent layer.
+- Building **presupuesto** and **Rec-Ord**, two local-first tools with a focus on calm, useful interfaces.
 - Exploring **AI agents, evaluations and retrieval** patterns for real product workflows.
 - Open to **remote fullstack roles** focused on Angular, TypeScript and Node.js.
 
